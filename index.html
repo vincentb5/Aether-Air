@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aether Air | Luxury in the Sky</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Inter:wght@400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0b0d;
+      color: #f8f8f8;
+      scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(15,15,18,0.85);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 70px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.5);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+    }
+
+    .logo {
+      font-family: 'Cinzel', serif;
+      color: #d4af37;
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+      text-shadow: 0 0 15px rgba(212,175,55,0.6);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #f8f8f8;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4af37;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.8)),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .hero h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 3rem;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+
+    .hero h1 span {
+      color: #d4af37;
+      text-shadow: 0 0 25px rgba(212,175,55,0.8);
+    }
+
+    .hero p {
+      margin-top: 15px;
+      color: #ccc;
+      font-size: 1.1rem;
+      max-width: 600px;
+      line-height: 1.6;
+    }
+
+    .hero button {
+      margin-top: 40px;
+      background: #d4af37;
+      border: none;
+      padding: 14px 38px;
+      border-radius: 40px;
+      color: #0b0b0d;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .hero button:hover {
+      background: #f1ce6b;
+      transform: scale(1.05);
+    }
+
+    /* About Section */
+    #about {
+      padding: 120px 80px;
+      background: #111;
+      text-align: center;
+    }
+
+    #about h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 2.4rem;
+      color: #d4af37;
+      margin-bottom: 25px;
+      text-shadow: 0 0 15px rgba(212,175,55,0.5);
+    }
+
+    #about p {
+      color: #bfbfbf;
+      font-size: 1rem;
+      line-height: 1.8;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .crew {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 60px;
+      gap: 50px;
+    }
+
+    .member {
+      background: #1a1a1a;
+      border-radius: 15px;
+      width: 260px;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .member:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(212,175,55,0.2);
+    }
+
+    .member img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .member h3 {
+      color: #d4af37;
+      font-family: 'Cinzel', serif;
+      margin-bottom: 8px;
+    }
+
+    .member p {
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    /* Luxury Section */
+    #luxury {
+      padding: 100px 80px;
+      text-align: center;
+      background: #0b0b0d;
+    }
+
+    #luxury h2 {
+      font-family: 'Cinzel', serif;
+      color: #fff;
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+
+    .luxury {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 50px;
+    }
+
+    .feature {
+      max-width: 280px;
+    }
+
+    .feature h3 {
+      color: #d4af37;
+      font-family: 'Cinzel', serif;
+    }
+
+    .feature p {
+      color: #aaa;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #888;
+      text-align: center;
+      padding: 40px 10px;
+      border-top: 1px solid #2a2a2a;
+    }
+
+    footer span {
+      color: #d4af37;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">AETHER AIR ✈</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#luxury">Luxury</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to <span>Aether Air</span></h1>
+    <p>Where every journey is a masterpiece of comfort, precision, and class — redefining luxury in the skies.</p>
+    <button>Book Your Flight</button>
+  </section>
+
+  <section id="about">
+    <h2>Meet the Crew</h2>
+    <p>At Aether Air, our elite crew defines excellence. Trained across the world’s most prestigious aviation academies, they bring unmatched precision, warmth, and care to every flight — ensuring your journey feels as effortless as it is unforgettable.</p>
+    <div class="crew">
+      <div class="member">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" alt="Captain">
+        <h3>Captain Morgan Hale</h3>
+        <p>With over 15 years of experience, Captain Hale is known for his smooth flights and calm leadership above the clouds.</p>
+      </div>
+      <div class="member">
+        <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=400&q=80" alt="Crew">
+        <h3>First Officer Clara Voss</h3>
+        <p>Precision and passion define Clara’s piloting style — ensuring every moment in the air is safe and seamless.</p>
+      </div>
+      <div class="member">
+        <img src="https://images.unsplash.com/photo-1610895972581-e61f8e9e8dbb?auto=format&fit=crop&w=400&q=80" alt="Attendant">
+        <h3>Chief Attendant Rina Sol</h3>
+        <p>Renowned for impeccable service and attention to detail, Rina leads our hospitality team with grace and warmth.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="luxury">
+    <h2>Luxury Without Limits</h2>
+    <div class="luxury">
+      <div class="feature">
+        <h3>Private Suites</h3>
+        <p>Unwind in personalized comfort with panoramic views and world-class amenities.</p>
+      </div>
+      <div class="feature">
+        <h3>Gourmet Cuisine</h3>
+        <p>Indulge in fine dining curated by Michelin-starred chefs — served with signature Aether elegance.</p>
+      </div>
+      <div class="feature">
+        <h3>Seamless Experience</h3>
+        <p>From boarding to arrival, every touchpoint is designed to feel effortless and refined.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 <span>Aether Air</span> — Elevate Your Experience</p>
+  </footer>
+</body>
+</html>
